@@ -13,8 +13,8 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Free Tuna - A Guitar Tuner</title>
 <meta name="description" content="A free guitar, bass and ukulele tuner that listens through the microphone and works offline. Pluck a string and turn the peg until the page turns green.">
-<meta name="theme-color" content="#e4573f" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#34100c" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#2d1b4e" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1a1030" media="(prefers-color-scheme: dark)">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icons/favicon.png" type="image/png" sizes="64x64">
 <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
@@ -30,10 +30,10 @@
 <link rel="preload" href="fonts/gabarito-latin.woff2" as="font" type="font/woff2" crossorigin>
 <style>
 @font-face{font-family:Gabarito;font-weight:400 900;font-display:swap;src:url(fonts/gabarito-latin.woff2) format("woff2")}
-:root{color-scheme:light dark;--bg:#e4573f;--ink:#1d0f0c;--on:#fff6e6;--pearl:#fff6e6;--maple:#efc98d;--maple2:#d9a861;--wood:#4a2419;--steel:#fffaf0;--card:#fff6e6;--well:#f0dcc0}
+:root{color-scheme:light dark;--bg:#2d1b4e;--ink:#f0e6ff;--on:#ffffff;--pearl:#3d2a6e;--maple:#b8a0d4;--maple2:#9a7dbf;--wood:#4a2419;--steel:#fffaf0;--card:#fff6e6;--well:#f0dcc0}
 :root.ok{--bg:#8edcc2;--on:#effff8;--pearl:#effff8}
 @media (prefers-color-scheme:dark){
-  :root{--bg:#34100c;--ink:#fbe9d3;--on:#34100c;--pearl:#5c231b;--maple:#b98a4c;--maple2:#94682f;--wood:#1d0806;--steel:#e9ddcb;--card:#4a1a12;--well:#34100c}
+  :root{--bg:#1a1030;--ink:#f0e6ff;--on:#1a1030;--pearl:#2d1b4e;--maple:#b8a0d4;--maple2:#9a7dbf;--wood:#0d0820;--steel:#f0e6ff;--card:#2d1b4e;--well:#1a1030}
   :root.ok{--bg:#0b4537;--on:#0b4537;--pearl:#17685a}
 }
 *{box-sizing:border-box;min-width:0}
@@ -97,7 +97,7 @@ button:disabled{opacity:.45;cursor:default}
     <path id="zone"/><g id="ticks"></g>
     <path id="ptr" d="M180 47 L188 84 L172 84 Z"/>
     <text id="note" x="180" y="168">–</text>
-    <image id="logo" href="icons/logo.webp" x="114" y="45" width="132" height="132"/>
+    <image id="logo" href="icons/icon-192.png" x="114" y="45" width="132" height="132"/>
   </svg>
   <p id="say" role="status">Ready to tune</p>
   <p id="sub">Start the mic and pluck a string, or tap a peg to hear its note.</p>
